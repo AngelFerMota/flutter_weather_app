@@ -1,0 +1,141 @@
+{
+  "@@locale": "en",
+  "appTitle": "Weather App",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "searchCity": "Search city...",
+  "@searchCity": {
+    "description": "Placeholder text for city search input"
+  },
+  "currentLocation": "Current Location",
+  "@currentLocation": {
+    "description": "Label for current location weather"
+  },
+  "temperature": "Temperature",
+  "@temperature": {
+    "description": "Label for temperature"
+  },
+  "feelsLike": "Feels like",
+  "@feelsLike": {
+    "description": "Label for feels like temperature"
+  },
+  "humidity": "Humidity",
+  "@humidity": {
+    "description": "Label for humidity"
+  },
+  "wind": "Wind",
+  "@wind": {
+    "description": "Label for wind information"
+  },
+  "pressure": "Pressure",
+  "@pressure": {
+    "description": "Label for atmospheric pressure"
+  },
+  "visibility": "Visibility",
+  "@visibility": {
+    "description": "Label for visibility"
+  },
+  "uvIndex": "UV Index",
+  "@uvIndex": {
+    "description": "Label for UV index"
+  },
+  "forecast": "5-Day Forecast",
+  "@forecast": {
+    "description": "Title for weather forecast section"
+  },
+  "today": "Today",
+  "@today": {
+    "description": "Label for today's weather"
+  },
+  "tomorrow": "Tomorrow",
+  "@tomorrow": {
+    "description": "Label for tomorrow's weather"
+  },
+  "retry": "Retry",
+  "@retry": {
+    "description": "Button text to retry an action"
+  },
+  "refresh": "Refresh",
+  "@refresh": {
+    "description": "Button text to refresh data"
+  },
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings page title"
+  },
+  "theme": "Theme",
+  "@theme": {
+    "description": "Theme setting label"
+  },
+  "language": "Language",
+  "@language": {
+    "description": "Language setting label"
+  },
+  "lightTheme": "Light",
+  "@lightTheme": {
+    "description": "Light theme option"
+  },
+  "darkTheme": "Dark",
+  "@darkTheme": {
+    "description": "Dark theme option"
+  },
+  "systemTheme": "System",
+  "@systemTheme": {
+    "description": "System theme option"
+  },
+  "english": "English",
+  "@english": {
+    "description": "English language option"
+  },
+  "spanish": "Español",
+  "@spanish": {
+    "description": "Spanish language option"
+  },
+  "noInternetConnection": "No internet connection",
+  "@noInternetConnection": {
+    "description": "Error message when there's no internet"
+  },
+  "noInternetConnectionDescription": "Please check your internet connection and try again.",
+  "@noInternetConnectionDescription": {
+    "description": "Description for no internet error"
+  },
+  "cityNotFound": "City not found",
+  "@cityNotFound": {
+    "description": "Error message when city is not found"
+  },
+  "cityNotFoundDescription": "Please check the city name and try again.",
+  "@cityNotFoundDescription": {
+    "description": "Description for city not found error"
+  },
+  "locationPermissionDenied": "Location permission denied",
+  "@locationPermissionDenied": {
+    "description": "Error message when location permission is denied"
+  },
+  "locationPermissionDeniedDescription": "Please enable location permission in settings to use this feature.",
+  "@locationPermissionDeniedDescription": {
+    "description": "Description for location permission denied"
+  },
+  "genericError": "Something went wrong",
+  "@genericError": {
+    "description": "Generic error message"
+  },
+  "genericErrorDescription": "An unexpected error occurred. Please try again.",
+  "@genericErrorDescription": {
+    "description": "Description for generic error"
+  },
+  "lastUpdated": "Last updated: {time}",
+  "@lastUpdated": {
+    "description": "Text showing when data was last updated",
+    "placeholders": {
+      "time": {
+        "type": "String",
+        "description": "The time when data was last updated"
+      }
+    }
+  },
+  "pullToRefresh": "Pull to refresh",
+  "@pullToRefresh": {
+    "description": "Pull to refresh instruction"
+  }
+}

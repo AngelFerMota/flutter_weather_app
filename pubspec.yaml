@@ -1,0 +1,72 @@
+name: flutter_weather_app
+description: A professional weather app built with Flutter featuring geolocation, multi-language support, and clean architecture.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+  flutter: '>=3.13.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  
+  # State Management
+  flutter_riverpod: ^2.4.9
+  hooks_riverpod: ^2.4.9
+  riverpod_annotation: ^2.3.3
+  
+  # HTTP & Networking
+  dio: ^5.3.2
+  
+  # JSON & Code Generation
+  freezed_annotation: ^2.4.1
+  json_annotation: ^4.8.1
+  
+  # Localization
+  intl: 0.20.2
+  
+  # Geolocation
+  geolocator: ^10.1.0
+  permission_handler: ^11.0.1
+  
+  # Local Storage
+  shared_preferences: ^2.2.2
+  
+  # Utils
+  equatable: ^2.0.5
+  flutter_dotenv: ^5.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  # Linting
+  flutter_lints: ^3.0.1
+  
+  # Code Generation
+  build_runner: ^2.4.7
+  freezed: ^2.4.6
+  json_serializable: ^6.7.1
+  riverpod_generator: ^2.3.9
+  
+  # Testing
+  mocktail: ^1.0.1
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  generate: true
+  
+  assets:
+    - assets/translations/
+    - .env
+
+flutter_intl:
+  enabled: true
+  arb_dir: assets/translations
+  output_dir: lib/core/localization/generated
+  class_name: S

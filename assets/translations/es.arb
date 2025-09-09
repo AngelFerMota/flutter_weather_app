@@ -1,0 +1,141 @@
+{
+  "@@locale": "es",
+  "appTitle": "App del Clima",
+  "@appTitle": {
+    "description": "El título de la aplicación"
+  },
+  "searchCity": "Buscar ciudad...",
+  "@searchCity": {
+    "description": "Texto de marcador de posición para la búsqueda de ciudad"
+  },
+  "currentLocation": "Ubicación Actual",
+  "@currentLocation": {
+    "description": "Etiqueta para el clima de la ubicación actual"
+  },
+  "temperature": "Temperatura",
+  "@temperature": {
+    "description": "Etiqueta para temperatura"
+  },
+  "feelsLike": "Sensación térmica",
+  "@feelsLike": {
+    "description": "Etiqueta para sensación térmica"
+  },
+  "humidity": "Humedad",
+  "@humidity": {
+    "description": "Etiqueta para humedad"
+  },
+  "wind": "Viento",
+  "@wind": {
+    "description": "Etiqueta para información del viento"
+  },
+  "pressure": "Presión",
+  "@pressure": {
+    "description": "Etiqueta para presión atmosférica"
+  },
+  "visibility": "Visibilidad",
+  "@visibility": {
+    "description": "Etiqueta para visibilidad"
+  },
+  "uvIndex": "Índice UV",
+  "@uvIndex": {
+    "description": "Etiqueta para índice UV"
+  },
+  "forecast": "Pronóstico 5 Días",
+  "@forecast": {
+    "description": "Título para la sección de pronóstico del tiempo"
+  },
+  "today": "Hoy",
+  "@today": {
+    "description": "Etiqueta para el clima de hoy"
+  },
+  "tomorrow": "Mañana",
+  "@tomorrow": {
+    "description": "Etiqueta para el clima de mañana"
+  },
+  "retry": "Reintentar",
+  "@retry": {
+    "description": "Texto del botón para reintentar una acción"
+  },
+  "refresh": "Actualizar",
+  "@refresh": {
+    "description": "Texto del botón para actualizar datos"
+  },
+  "settings": "Configuración",
+  "@settings": {
+    "description": "Título de la página de configuración"
+  },
+  "theme": "Tema",
+  "@theme": {
+    "description": "Etiqueta para configuración de tema"
+  },
+  "language": "Idioma",
+  "@language": {
+    "description": "Etiqueta para configuración de idioma"
+  },
+  "lightTheme": "Claro",
+  "@lightTheme": {
+    "description": "Opción de tema claro"
+  },
+  "darkTheme": "Oscuro",
+  "@darkTheme": {
+    "description": "Opción de tema oscuro"
+  },
+  "systemTheme": "Sistema",
+  "@systemTheme": {
+    "description": "Opción de tema del sistema"
+  },
+  "english": "English",
+  "@english": {
+    "description": "Opción de idioma inglés"
+  },
+  "spanish": "Español",
+  "@spanish": {
+    "description": "Opción de idioma español"
+  },
+  "noInternetConnection": "Sin conexión a internet",
+  "@noInternetConnection": {
+    "description": "Mensaje de error cuando no hay internet"
+  },
+  "noInternetConnectionDescription": "Por favor verifica tu conexión a internet e inténtalo de nuevo.",
+  "@noInternetConnectionDescription": {
+    "description": "Descripción para error sin internet"
+  },
+  "cityNotFound": "Ciudad no encontrada",
+  "@cityNotFound": {
+    "description": "Mensaje de error cuando no se encuentra la ciudad"
+  },
+  "cityNotFoundDescription": "Por favor verifica el nombre de la ciudad e inténtalo de nuevo.",
+  "@cityNotFoundDescription": {
+    "description": "Descripción para error de ciudad no encontrada"
+  },
+  "locationPermissionDenied": "Permiso de ubicación denegado",
+  "@locationPermissionDenied": {
+    "description": "Mensaje de error cuando se deniega el permiso de ubicación"
+  },
+  "locationPermissionDeniedDescription": "Por favor habilita el permiso de ubicación en configuración para usar esta función.",
+  "@locationPermissionDeniedDescription": {
+    "description": "Descripción para permiso de ubicación denegado"
+  },
+  "genericError": "Algo salió mal",
+  "@genericError": {
+    "description": "Mensaje de error genérico"
+  },
+  "genericErrorDescription": "Ocurrió un error inesperado. Por favor inténtalo de nuevo.",
+  "@genericErrorDescription": {
+    "description": "Descripción para error genérico"
+  },
+  "lastUpdated": "Última actualización: {time}",
+  "@lastUpdated": {
+    "description": "Texto que muestra cuándo se actualizaron los datos por última vez",
+    "placeholders": {
+      "time": {
+        "type": "String",
+        "description": "La hora cuando se actualizaron los datos por última vez"
+      }
+    }
+  },
+  "pullToRefresh": "Desliza para actualizar",
+  "@pullToRefresh": {
+    "description": "Instrucción para deslizar y actualizar"
+  }
+}
